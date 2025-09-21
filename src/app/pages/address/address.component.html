@@ -1,0 +1,82 @@
+<div class="container">
+    <mat-card class="login-card">
+      <!-- Cabeçalho do card (título, subtítulo, etc.) -->
+      <mat-card-header>
+        <mat-card-title>Address</mat-card-title>
+      </mat-card-header>
+  
+      <!-- Conteúdo principal do card -->
+      <mat-card-content>
+        <!-- Formulário Template-Driven -->
+        <form class="example-form" #loginForm="ngForm" >
+
+      <!-- Campo de E-mail -->
+      <mat-form-field class="example-full-width">
+        <mat-label>Name</mat-label>
+        <input
+          matInput
+          type="text"
+          placeholder="your name"
+          name="name"
+          ngModel
+          required
+          name
+          #name="ngModel"
+        />
+        <!-- Mensagens de Erro -->
+      </mat-form-field>
+
+            <!-- Campo de E-mail -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Customer id</mat-label>
+                <input
+                  matInput
+                  type="text"
+                  placeholder="your customer id"
+                  name="customerid"
+                  ngModel
+                  required
+                  customerid
+                  #customerid="ngModel"
+                />
+                <!-- Mensagens de Erro -->
+              </mat-form-field>
+
+                 <!-- Campo de E-mail -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Complex</mat-label>
+                <input
+                  matInput
+                  type="text"
+                  placeholder="your complex number"
+                  name="complex"
+                  ngModel
+                  required
+                  complex
+                  #complex="ngModel"
+                />
+                <!-- Mensagens de Erro -->
+              </mat-form-field>
+
+                       <!-- Campo de E-mail -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Postalcode</mat-label>
+                <input
+                  matInput
+                  type="text"
+                  placeholder="your postalcode"
+                  name="postalcode"
+                  ngModel
+                  required
+                  postalcode
+                  #postalcode="ngModel"
+                />
+                <!-- Mensagens de Erro -->
+              </mat-form-field>
+
+          <!-- Ações (botão e link) -->
+          <mat-card-actions>
+            <button mat-raised-button color="primary" type="submit">
+              Submit
+            </button>
+

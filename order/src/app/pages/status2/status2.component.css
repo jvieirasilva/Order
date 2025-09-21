@@ -1,0 +1,32 @@
+/* Centraliza o card na tela e adiciona um fundo suave */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #ECE9E6, #FFFFFF); /* Exemplo de gradiente */
+  }
+  
+  /* Estilização do card para ficar com bordas arredondadas e sombra */
+  .login-card {
+    width: 400px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+  }
+  
+  /* Formulário com largura definida */
+  .example-form {
+    margin-top: 10px;
+  }
+  
+  /* Campos ocupando 100% da largura dentro do form-field */
+  .example-full-width {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+  
+  /* Caso queira que cada mat-form-field ocupe a linha toda */
+  mat-form-field {
+    display: block;
+  }

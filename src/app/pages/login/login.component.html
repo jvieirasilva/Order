@@ -1,0 +1,79 @@
+<div class="container">
+    <mat-card class="login-card">
+      <!-- Cabeçalho do card (título, subtítulo, etc.) -->
+      <mat-card-header>
+        <mat-card-title>Login</mat-card-title>
+        <mat-card-subtitle>Bem-vindo(a) de volta!</mat-card-subtitle>
+      </mat-card-header>
+  
+      <!-- Conteúdo principal do card -->
+      <mat-card-content>
+        <!-- Formulário Template-Driven -->
+        <form class="example-form" #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+          <div *ngIf="successMessage" class="success-message">
+            {{ successMessage }}
+          </div>
+          <div *ngIf="errorMessage" class="error-message">
+            {{ errorMessage }}
+          </div>
+          
+          <!-- Campo de E-mail -->
+          <mat-form-field class="example-full-width">
+            <mat-label>Email</mat-label>
+            <mat-icon matPrefix>email</mat-icon>
+            <input
+              matInput
+              type="email"
+              placeholder="Digite seu e-mail"
+              name="email"
+              ngModel
+              required
+              email
+              #email="ngModel"
+            />
+            <!-- Mensagens de Erro -->
+            <mat-error *ngIf="email.invalid && (email.dirty || email.touched)">
+              <!-- Se o campo estiver vazio -->
+              <span *ngIf="email.errors?.['required']">
+                O campo Email é obrigatório
+              </span>
+              <!-- Se o formato do email for inválido -->
+              <span *ngIf="email.errors?.['email']">
+                Digite um e-mail válido
+              </span>
+            </mat-error>
+          </mat-form-field>
+  
+          <!-- Campo de Senha -->
+          <mat-form-field class="example-full-width">
+            <mat-label>Senha</mat-label>
+            <mat-icon matPrefix>lock</mat-icon>
+            <input
+              matInput
+              type="password"
+              placeholder="Digite sua senha"
+              name="password"
+              ngModel
+              required
+              #password="ngModel"
+            />
+            <mat-error *ngIf="password.invalid && (password.dirty || password.touched)">
+              O campo Senha é obrigatório
+            </mat-error>
+          </mat-form-field>
+  
+          <!-- Ações (botão e link) -->
+          <mat-card-actions>
+            <button mat-raised-button color="primary" type="submit">
+              Entrar
+            </button>
+            <!-- Ajuste o routerLink ou href conforme sua rota de recuperação de senha -->
+            <a mat-button color="accent" routerLink="/esqueci-minha-senha">
+              Esqueceu a senha?
+            </a>
+          </mat-card-actions>
+  
+        </form>
+      </mat-card-content>
+    </mat-card>
+  </div>

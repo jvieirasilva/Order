@@ -1,0 +1,31 @@
+<mat-sidenav-container class="sidenav-container" >
+ <mat-sidenav  *ngIf="hasToken" #drawer class="sidenav" fixedInViewport [mode]="'side'" [opened]="hasToken">
+  <mat-nav-list >
+      <a mat-list-item routerLink="/register">Registrar</a>
+      <a mat-list-item routerLink="/login">Login</a>
+      <a mat-list-item routerLink="/address">Endereço</a>
+      <a mat-list-item routerLink="/customer">Cliente</a>
+      <a mat-list-item routerLink="/item">Item</a>
+      <a mat-list-item routerLink="/order">Pedido</a>
+      <a mat-list-item routerLink="/producer">Produtor</a>
+      <a mat-list-item routerLink="/product">Produto</a>
+      <a mat-list-item routerLink="/status2">Status</a>
+       <a mat-list-item routerLink="/order">order</a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <mat-toolbar color="primary" class="toolbar">
+      
+      <button  mat-icon-button (click)="drawer.toggle()" class="menu-button">
+        <mat-icon>menu</mat-icon>
+      </button>
+       <span>🚀 FUNCIONOU! {{ hasToken ? '- Logado' : '' }}</span>
+    </mat-toolbar>
+  
+
+    <div class="main-content">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

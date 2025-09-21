@@ -1,0 +1,66 @@
+<div class="container">
+    <mat-card class="login-card">
+      <!-- Cabeçalho do card (título, subtítulo, etc.) -->
+      <mat-card-header>
+        <mat-card-title>Order</mat-card-title>
+      </mat-card-header>
+  
+      <!-- Conteúdo principal do card -->
+      <mat-card-content>
+        <!-- Formulário Template-Driven -->
+        <form class="example-form" #loginForm="ngForm" >
+
+      <!-- Campo de E-mail -->
+      <mat-form-field class="example-full-width">
+        <mat-label>Product Total Value</mat-label>
+        <input
+          matInput
+          type="text"
+          placeholder="your total value"
+          name="producttotalvalue"
+          ngModel
+          required
+          producttotalvalue
+          #producttotalvalue="ngModel"
+        />
+        <!-- Mensagens de Erro -->
+      </mat-form-field>
+
+          <!-- Campo de E-mail -->
+          <mat-form-field class="example-full-width">
+            <mat-label>Order Total Value</mat-label>
+            <input
+              matInput
+              type="text"
+              placeholder="your order value"
+              name="ordertotalvalue"
+              ngModel
+              required
+              ordertotalvalue
+              #ordertotalvalue="ngModel"
+            />
+            <!-- Mensagens de Erro -->
+          </mat-form-field>
+
+          
+          <!-- Campo de E-mail -->
+          <mat-form-field class="example-full-width">
+            <mat-label>Data Creation</mat-label>
+            <input
+              matInput
+              type="text"
+              placeholder="your data creation"
+              name="datacreation"
+              ngModel
+              required
+              datacreation
+              #datacreation="ngModel"
+            />
+            <!-- Mensagens de Erro -->
+          </mat-form-field>
+
+          <!-- Ações (botão e link) -->
+          <mat-card-actions>
+            <button mat-raised-button color="primary" type="submit">
+              Submit
+            </button>

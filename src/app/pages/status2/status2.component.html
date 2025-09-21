@@ -1,0 +1,33 @@
+<div class="container">
+    <mat-card class="login-card">
+      <!-- Cabeçalho do card (título, subtítulo, etc.) -->
+      <mat-card-header>
+        <mat-card-title>Status</mat-card-title>
+      </mat-card-header>
+  
+      <!-- Conteúdo principal do card -->
+      <mat-card-content>
+        <!-- Formulário Template-Driven -->
+        <form class="example-form" #loginForm="ngForm" >
+
+      <!-- Campo de E-mail -->
+      <mat-form-field class="example-full-width">
+        <mat-label>Description</mat-label>
+        <input
+          matInput
+          type="text"
+          placeholder="your description"
+          name="description"
+          ngModel
+          required
+          description
+          #description="ngModel"
+        />
+        <!-- Mensagens de Erro -->
+      </mat-form-field>
+
+          <!-- Ações (botão e link) -->
+          <mat-card-actions>
+            <button mat-raised-button color="primary" type="submit">
+              Submit
+            </button>

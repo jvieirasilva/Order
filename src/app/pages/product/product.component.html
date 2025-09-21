@@ -1,0 +1,49 @@
+<div class="container">
+  <form class="example-form" #form="ngForm" (ngSubmit)="onSubmit(form)">
+    <div *ngIf="message" [ngStyle]="{ color: success ? 'green' : 'red' }">
+      {{ message }}
+    </div>
+
+    <mat-card class="login-card">
+      <mat-card-header>
+        <mat-card-title>Product</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content>
+        <!-- Campo Description -->
+        <mat-form-field class="example-full-width">
+          <mat-label>Description</mat-label>
+          <input
+            matInput
+            type="text"
+            placeholder="Your description"
+            name="description"
+            ngModel
+            required
+            #description="ngModel"
+          />
+        </mat-form-field>
+
+        <!-- Campo Unity Value -->
+        <mat-form-field class="example-full-width">
+          <mat-label>Unity Value</mat-label>
+          <input
+            matInput
+            type="text"
+            placeholder="The Unity Value"
+            name="unityValue"
+            ngModel
+            required
+            #unityValue="ngModel"
+          />
+        </mat-form-field>
+      </mat-card-content>
+
+      <mat-card-actions>
+        <button mat-raised-button color="primary" (click)="onSubmit(form)">
+          Submit
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </form>
+</div>
